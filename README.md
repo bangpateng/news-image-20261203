@@ -1,6 +1,6 @@
-![bounty](https://make.fun/badge/news-image-20261203.svg)
-![rank](https://make.fun/badge/news-image-20261203/HK5ricA7sHXuUKDb8Xokn8PBYK2T1xJ2hNUtkF9M7Gyj/news-image-20261203/rank.svg)
-![reward](https://make.fun/badge/news-image-20261203/HK5ricA7sHXuUKDb8Xokn8PBYK2T1xJ2hNUtkF9M7Gyj/news-image-20261203/reward.svg)
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/bangpateng/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/bangpateng/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
 # The World in One Day — Thursday 3 December 2026
 
